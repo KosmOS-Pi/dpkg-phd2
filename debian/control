@@ -1,7 +1,8 @@
 Source: phd2
 Section: misc
 Priority: optional
-Maintainer: Matteo Piscitelli <matteo@matteopiscitelli.it>
+Maintainer: KosmOS Packaging Team <packages@kosmos-pi.org>
+Uploaders: Matteo Piscitelli <matteo@kosmos-pi.org>
 Build-Depends: cmake, debhelper-compat (= 13), pkg-config, libwxgtk3.2-dev, wx-common, wx3.2-i18n, libindi-dev, libnova-dev, gettext, zlib1g-dev, libx11-dev, libcurl4-gnutls-dev, libopencv-dev, libeigen3-dev, libgtest-dev, libcfitsio-dev
 Standards-Version: 4.7.0
 Homepage: https://openphdguiding.org/
